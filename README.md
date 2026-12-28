@@ -104,7 +104,7 @@ It is not a perfect placebo, because both pairs still contain the dollar. It als
 
 - **Your broker is not my data.** The spot prices come from one free source that names no broker. Your spread at 9:55 could be wider.
 - **Speed matters.** Five seconds late costs about a quarter of the profit, a full minute more than half.
-- **December 25.** All four Christmas trades on USD/JPY lost, and spreads are very wide that day. They are included.
+- **The stop gets hit.** About one USD/JPY trade in five hits it. That costs about 12 pips, while the average winner makes about 10.
 - **Futures slippage is assumed.** I had no 6J quotes.
 - **Edges fade.** My first gotobi strategy did.
 
